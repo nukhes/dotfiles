@@ -1,0 +1,22 @@
+dotfiles
+
+Minimal, flat, XDG-compliant dotfiles and suckless stack for Alpine Linux.
+
+Layout:
+  Makefile         POSIX build, symlink, and Alpine system setup
+  profile          Login shell environment (~/.profile)
+  pkgs.alpine      Categorized Alpine Linux package list
+  user-dirs.dirs   XDG user directories mapping (~/tmp and ~/var)
+  user-dirs.conf   Disable automatic XDG user-dirs updates
+  sh/              POSIX shell configuration (shrc)
+  x11/             X11 session startup (xinitrc)
+  bin/             User scripts linked into ~/.local/bin
+  dwm/             Dynamic window manager source
+  st/              Simple terminal source
+  dmenu/           Dynamic menu source
+  slstatus/        Status monitor source
+
+Bootstrap:
+  1. doas make sys
+  2. make install
+  3. Log out and log back in on tty1 to start X

@@ -1,0 +1,14 @@
+#!/bin/sh
+
+if [ -z "${DBUS_SESSION_BUS_ADDRESS:-}" ] && command -v dbus-launch >/dev/null 2>&1; then
+	eval "$(dbus-launch --sh-syntax --exit-with-session)"
+fi
+
+setxkbmap us &
+pipewire &
+pipewire-pulse &
+wireplumber &
+udiskie --no-tray &
+command -v slstatus >/dev/null 2>&1 && slstatus &
+
+exec dwm

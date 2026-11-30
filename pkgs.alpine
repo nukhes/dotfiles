@@ -1,0 +1,68 @@
+# xorg & graphics
+xorg-server
+xf86-input-libinput
+mesa-dri-gallium
+eudev
+xinit
+setxkbmap
+
+# build & x11 headers
+build-base
+libx11-dev
+libxft-dev
+libxinerama-dev
+freetype-dev
+fontconfig-dev
+
+# system & network
+doas
+acpid
+dbus
+dbus-x11
+polkit
+brightnessctl
+kbd-bkeymaps
+rfkill
+tailscale
+syncthing
+
+# audio & bluetooth
+alsa-utils
+pipewire
+wireplumber
+pipewire-pulse
+pipewire-spa-bluez
+bluez
+bluez-openrc
+
+# files & automount
+thunar
+thunar-archive-plugin
+xarchiver
+p7zip
+gvfs
+udisks2
+udiskie
+ntfs-3g
+exfatprogs
+dosfstools
+
+# apps & cli
+chromium
+zathura
+zathura-pdf-mupdf
+neovim
+git
+curl
+ca-certificates
+eza
+zoxide
+bat
+ripgrep
+fd
+btop
+
+# fonts
+font-terminus
+font-dejavu
+font-jetbrains-mono-nerd
