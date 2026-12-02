@@ -25,6 +25,10 @@ kbd-bkeymaps
 rfkill
 tailscale
 syncthing
+bash
+curl
+wget
+ca-certificates
 
 # audio & bluetooth
 alsa-utils
